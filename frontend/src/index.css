@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 17% 7%;
+    --foreground: 180 10% 95%;
+
+    --card: 220 15% 10%;
+    --card-foreground: 180 10% 95%;
+
+    --popover: 220 15% 10%;
+    --popover-foreground: 180 10% 95%;
+
+    --primary: 175 70% 50%;
+    --primary-foreground: 220 17% 7%;
+
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 180 10% 95%;
+
+    --muted: 220 15% 15%;
+    --muted-foreground: 180 5% 60%;
+
+    --accent: 175 70% 50%;
+    --accent-foreground: 220 17% 7%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 180 10% 95%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 175 70% 50%;
+
+    --radius: 0.75rem;
+    
+    /* Chat-specific colors */
+    --chat-bubble-sent: 175 70% 50%;
+    --chat-bubble-received: 220 15% 15%;
+    --system-message: 220 15% 13%;
+    --online-indicator: 140 80% 50%;
+    --typing-indicator: 175 70% 50%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(175 70% 50%), hsl(200 70% 50%));
+    --gradient-background: linear-gradient(180deg, hsl(220 17% 7%), hsl(220 20% 10%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
